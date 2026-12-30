@@ -25,7 +25,7 @@ For production, verify a domain in Resend and change `RESEND_FROM_EMAIL` to an a
 ## Project structure
 
 ```text
-portfolio-Chirag/
+Neel_Portfolio/
 ├── app.py                         # Development entry point
 ├── portfolio/
 │   ├── __init__.py                # Flask application factory and configuration
