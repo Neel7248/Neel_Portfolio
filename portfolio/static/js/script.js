@@ -168,7 +168,7 @@
     };
 
     const copyEmail = async () => {
-      const email = qs("[data-copy-email]")?.dataset.copyEmail || "223chirag2012@sjcem.edu.in";
+      const email = qs("[data-copy-email]")?.dataset.copyEmail || "pawaskarneel@gmail.com";
       try {
         await navigator.clipboard.writeText(email);
         showToast("Email copied to clipboard");
@@ -177,24 +177,17 @@
       }
     };
 
-    const downloadResume = () => {
-      qs('a[download][href*="Chirag_resume"]')?.click();
-      showToast("Résumé download started");
-    };
-
     const commands = [
       { id: "home", group: "Navigate", glyph: "01", label: "Return to home", detail: "Back to the opening scene", keywords: "hero start top", run: () => goToSection("home") },
-      { id: "about", group: "Navigate", glyph: "02", label: "Meet Chirag", detail: "Story, education, and profile", keywords: "about biography profile", run: () => goToSection("about") },
-      { id: "skills", group: "Navigate", glyph: "03", label: "Open the technology stack", detail: "Languages, backend, data, and web", keywords: "skills tools stack java sql node", run: () => goToSection("skills") },
-      { id: "projects", group: "Navigate", glyph: "04", label: "Explore selected work", detail: "Six practical builds and systems", keywords: "projects work portfolio", run: () => goToSection("projects") },
-      { id: "journey", group: "Navigate", glyph: "05", label: "View the journey", detail: "Education and experience timeline", keywords: "journey education experience timeline", run: () => goToSection("journey") },
+      { id: "about", group: "Navigate", glyph: "02", label: "Meet Neel", detail: "Story, education, and profile", keywords: "about biography profile", run: () => goToSection("about") },
+      { id: "skills", group: "Navigate", glyph: "03", label: "Open the technology stack", detail: "Frontend, backend, SQL, and tools", keywords: "skills tools stack html css js python sql", run: () => goToSection("skills") },
+      { id: "projects", group: "Navigate", glyph: "04", label: "Explore selected work", detail: "Web apps, dashboards, and systems", keywords: "projects work portfolio", run: () => goToSection("projects") },
+      { id: "journey", group: "Navigate", glyph: "05", label: "View the journey", detail: "Education and internship timeline", keywords: "journey education experience timeline", run: () => goToSection("journey") },
       { id: "contact", group: "Navigate", glyph: "06", label: "Start a conversation", detail: "Jump directly to the contact form", keywords: "contact message hire email", run: () => goToSection("contact") },
-      { id: "systems", group: "Project filter", glyph: "ML", label: "Show Systems & ML", detail: "SmartFix and Smishing Detection", keywords: "machine learning system windows sms", run: () => filterProjects("systems") },
-      { id: "community", group: "Project filter", glyph: "CO", label: "Show community projects", detail: "Healthcare and student living", keywords: "community health room share", run: () => filterProjects("community") },
-      { id: "web", group: "Project filter", glyph: "WB", label: "Show web projects", detail: "Shopping and portfolio experiences", keywords: "web website frontend", run: () => filterProjects("web") },
+      { id: "health", group: "Project filter", glyph: "HD", label: "Show Health & Diagnostics", detail: "SmartFix AI Console and Employee Health Portal", keywords: "health medical smartfix diagnostics portal", run: () => filterProjects("health") },
+      { id: "erp", group: "Project filter", glyph: "ER", label: "Show Enterprise ERP", detail: "Pharma ERP Web Modules", keywords: "erp pharma web modules sql", run: () => filterProjects("erp") },
       { id: "surprise", group: "Experiment", glyph: "✦", label: "Surprise me", detail: "Spotlight a random project", keywords: "random crazy discover project", run: spotlightRandomProject },
-      { id: "copy-email", group: "Quick action", glyph: "@", label: "Copy email address", detail: "Put Chirag's email on your clipboard", keywords: "copy mail contact", run: copyEmail },
-      { id: "resume", group: "Quick action", glyph: "↓", label: "Download résumé", detail: "Save the latest résumé as a PDF", keywords: "resume cv pdf download", run: downloadResume },
+      { id: "copy-email", group: "Quick action", glyph: "@", label: "Copy email address", detail: "Put Neel's email on your clipboard", keywords: "copy mail contact", run: copyEmail },
     ];
 
     const setActive = (nextIndex, shouldScroll = true) => {
@@ -1504,8 +1497,8 @@
           ? serviceMessage
           : "The form could not send right now.";
         const emailLink = document.createElement("a");
-        emailLink.href = "mailto:223chirag2012@sjcem.edu.in";
-        emailLink.textContent = "223chirag2012@sjcem.edu.in";
+        emailLink.href = "mailto:pawaskarneel@gmail.com";
+        emailLink.textContent = "pawaskarneel@gmail.com";
         status.replaceChildren(document.createTextNode(`${safeMessage} Please email `), emailLink, document.createTextNode("."));
       } finally {
         if (button) button.disabled = false;

@@ -73,8 +73,8 @@ class PortfolioAppTests(unittest.TestCase):
         response = self.client.post(
             "/api/contact",
             json={
-                "name": "Chirag Abhijit Patil",
-                "email": "chirag2611patil@gmail.com",
+                "name": "Neel Pawaskar",
+                "email": "pawaskarneel@gmail.com",
                 "subject": "nin",
                 "message": "aq",
             },

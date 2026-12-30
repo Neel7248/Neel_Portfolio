@@ -1,4 +1,4 @@
-# Chirag Patil — Portfolio
+# Neel Pawaskar — Portfolio
 
 A responsive portfolio built with semantic HTML, modern CSS, native JavaScript, and a small Flask contact API powered by Resend.
 

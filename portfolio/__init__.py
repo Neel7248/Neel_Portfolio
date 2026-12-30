@@ -20,10 +20,10 @@ def create_app(test_config: dict | None = None) -> Flask:
         MAX_CONTENT_LENGTH=32 * 1024,
         RESEND_API_KEY=os.getenv("RESEND_API_KEY", "").strip(),
         RESEND_FROM_EMAIL=os.getenv(
-            "RESEND_FROM_EMAIL", "Chirag Portfolio <onboarding@resend.dev>"
+            "RESEND_FROM_EMAIL", "Neel Pawaskar Portfolio <onboarding@resend.dev>"
         ).strip(),
         CONTACT_TO_EMAIL=os.getenv(
-            "CONTACT_TO_EMAIL", "223chirag2012@sjcem.edu.in"
+            "CONTACT_TO_EMAIL", "pawaskarneel@gmail.com"
         ).strip(),
     )
 
